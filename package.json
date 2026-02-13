@@ -1,0 +1,21 @@
+{
+  "name": "qaror-qabul-qiluvchi",
+  "version": "1.0.0",
+  "description": "Tasodifiy qaror qabul qilish uchun aylanadigan g'ildirak",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "dev": "live-server --port=3000 --watch=."
+  },
+  "keywords": [
+    "decision",
+    "wheel",
+    "random",
+    "spinner"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
